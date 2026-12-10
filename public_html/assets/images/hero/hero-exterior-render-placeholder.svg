@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="KSMB The Royal Retreat - Exterior Elevation">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10233F"/>
+      <stop offset="100%" stop-color="#0B192E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  
+      <line x1="48" y1="48" x2="1552" y2="48" stroke="rgba(196,164,106,0.28)" stroke-width="1"/>
+      <line x1="48" y1="852" x2="1552" y2="852" stroke="rgba(196,164,106,0.28)" stroke-width="1"/>
+      <rect x="512" y="162" width="576" height="378" fill="none" stroke="rgba(196,164,106,0.28)" stroke-width="1.2"/>
+      <line x1="800" y1="126.00000000000001" x2="800" y2="558" stroke="#C4A46A" stroke-opacity="0.35" stroke-width="1"/>
+      <line x1="416" y1="540" x2="1184" y2="540" stroke="#C4A46A" stroke-opacity="0.55" stroke-width="1.5"/>
+    
+  <g font-family="Georgia, serif" text-anchor="middle">
+    <text x="800" y="378" font-size="24" letter-spacing="3" fill="#C4A46A">AUTHORIZED EXTERIOR RENDER</text>
+    <text x="800" y="450" font-size="45" fill="#F5F2EB">KSMB The Royal Retreat - Exterior Elevation</text>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <text x="800" y="504.00000000000006" font-size="22" fill="rgba(245,242,235,0.68)">Authorized Project Visual Required · Replace with official 1920x1080 render</text>
+  </g>
+</svg>

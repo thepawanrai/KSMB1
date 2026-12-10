@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Sky Garden (14th Level)">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10233F"/>
+      <stop offset="100%" stop-color="#0B192E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  
+      <line x1="48" y1="48" x2="1152" y2="48" stroke="rgba(196,164,106,0.28)" stroke-width="1"/>
+      <line x1="48" y1="752" x2="1152" y2="752" stroke="rgba(196,164,106,0.28)" stroke-width="1"/>
+      <rect x="384" y="144" width="432" height="336" fill="none" stroke="rgba(196,164,106,0.28)" stroke-width="1.2"/>
+      <line x1="600" y1="112.00000000000001" x2="600" y2="496" stroke="#C4A46A" stroke-opacity="0.35" stroke-width="1"/>
+      <line x1="312" y1="480" x2="888" y2="480" stroke="#C4A46A" stroke-opacity="0.55" stroke-width="1.5"/>
+    
+  <g font-family="Georgia, serif" text-anchor="middle">
+    <text x="600" y="336" font-size="18" letter-spacing="3" fill="#C4A46A">GALLERY 05</text>
+    <text x="600" y="400" font-size="34" fill="#F5F2EB">Sky Garden (14th Level)</text>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <text x="600" y="448.00000000000006" font-size="17" fill="rgba(245,242,235,0.68)">Authorized Project Visual Required · Official sky garden render required</text>
+  </g>
+</svg>

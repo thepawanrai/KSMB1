@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="3 BHK + Servant · Carpet Area 1,558 sq. ft.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F2EB"/>
+      <stop offset="100%" stop-color="#EAE5DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  
+      <rect x="216" y="128" width="768" height="463.99999999999994" fill="none" stroke="rgba(16,35,63,0.16)" stroke-width="1.5"/>
+      <line x1="528" y1="128" x2="528" y2="592" stroke="rgba(16,35,63,0.16)" stroke-width="1"/>
+      <line x1="216" y1="360" x2="983.9999999999999" y2="360" stroke="rgba(16,35,63,0.16)" stroke-width="1"/>
+      <line x1="768" y1="128" x2="768" y2="360" stroke="rgba(16,35,63,0.16)" stroke-width="1"/>
+      <rect x="252" y="152" width="240" height="184" fill="none" stroke="#C4A46A" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+    
+  <g font-family="Georgia, serif" text-anchor="middle">
+    <text x="600" y="336" font-size="18" letter-spacing="3" fill="#C4A46A">FLOOR PLAN SCHEMATIC</text>
+    <text x="600" y="400" font-size="34" fill="#10233F">3 BHK + Servant · Carpet Area 1,558 sq. ft.</text>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <text x="600" y="448.00000000000006" font-size="17" fill="#5C6470">Authorized Project Visual Required · Replace with approved 3 BHK floor plan</text>
+  </g>
+</svg>
